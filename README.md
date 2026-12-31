@@ -15,7 +15,7 @@ Python, Pandas, NumPy, XGBoost, Scikit-learn, SciPy, Streamlit, Plotly.
 ## Usage
 ```bash
 pip install pandas numpy matplotlib xgboost scikit-learn scipy streamlit plotly
-python code.py
+python capacity.py
 streamlit run app.py
 ```
 
