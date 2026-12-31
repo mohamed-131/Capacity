@@ -20,7 +20,13 @@ streamlit run app.py
 ```
 
 ## Dataset
-Open Power System Data (OPSD) – German electricity time-series data.
+This project uses 26,280 hourly German electricity observations filtered from Open Power System Data (OPSD).
+
+**Source:** Open Power System Data. 2020. Data Package Time Series. Version 2020-10-06.
+
+**Download:** https://doi.org/10.25832/time_series/2020-10-06
+
+The dataset is not redistributed in this repository due to third-party licensing considerations. Users can obtain it directly from the original provider.
 
 ## Limitations
 Capacity optimization represents a simulated 24-hour planning scenario. Wind forecasting accuracy is limited by the absence of weather forecast data.
